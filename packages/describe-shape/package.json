@@ -17,6 +17,9 @@
     "type": "git",
     "url": "git+https://github.com/dannywrayuk/utilities.git"
   },
+  "bugs": {
+    "url": "https://github.com/dannywrayuk/utilities/issues"
+  },
   "files": [
     "/dist"
   ],
